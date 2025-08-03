@@ -66,6 +66,11 @@ export const seedFeatureFlags = async (
         value: false,
       },
       {
+        key: FeatureFlagKey.IS_PIN_COMMAND_MENU_ENABLED,
+        workspaceId: workspaceId,
+        value: true,
+      },
+      {
         key: FeatureFlagKey.IS_API_KEY_ROLES_ENABLED,
         workspaceId: workspaceId,
         value: true,
